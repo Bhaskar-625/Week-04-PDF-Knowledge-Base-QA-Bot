@@ -1,0 +1,6 @@
+filename,source_id,publication_date,allowed_audience,extraction_status
+library_hours.txt,LIB-001,2026-12-01,All students,TXT read successfully
+exam_rules.txt,EXM-002,2026-12-02,All students,TXT read successfully
+leave_policy.txt,HAN-003,2026-12-03,Students and faculty,TXT read successfully
+lab_faq.txt,LAB-004,2026-12-04,Students,TXT read successfully
+fictional_student_handbook.pdf,PDF-005,2026-12-05,All students,Two pages extracted with pypdf

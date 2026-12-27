@@ -1,0 +1,12 @@
+flowchart TD
+  A[TXT documents + approved PDF] --> B[Load and extract text]
+  B --> C[Manifest metadata]
+  C --> D[Chunk text]
+  D --> E[TF-IDF vectorization]
+  E --> F[(Local vector store: vectors + text + source/page)]
+  Q[User question] --> R[Vectorize question]
+  R --> S[Cosine similarity top-k]
+  F --> S
+  S --> T{Score above threshold?}
+  T -->|Yes| U[Show source-labeled evidence]
+  T -->|No| V[NO_EVIDENCE abstention]

@@ -1,0 +1,9 @@
+test_id,question,expected_source_ids,expected_supported
+Q01,How long can undergraduate students borrow books?,LIB-001,true
+Q02,What must I bring to enter the examination hall?,EXM-002,true
+Q03,How early should planned leave be submitted?,HAN-003,true
+Q04,When is the computer laboratory open?,LAB-004,true
+Q05,Who should I contact for academic guidance?,PDF-005,true
+Q06,What should I do if I lose a borrowed library book?,PDF-005,true
+Q07,What is the college hostel monthly fee?,,false
+Q08,Who won the national football championship last year?,,false

@@ -1,0 +1,10 @@
+FICTIONAL COMPUTER LAB FAQ
+Source ID: LAB-004
+Publication date: 2026-12-04
+Audience: Students
+
+The computer laboratory is open from 9:00 AM to 5:00 PM on working days.
+Students must use their assigned login credentials and should log out after each session.
+Food and drinks are not allowed near the computers.
+Report hardware or network problems to the laboratory assistant.
+Do not install software or change system settings without permission.

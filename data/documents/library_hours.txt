@@ -1,0 +1,10 @@
+FICTIONAL LIBRARY FAQ
+Source ID: LIB-001
+Publication date: 2026-12-01
+Audience: All students
+
+The fictional campus library is open Monday to Friday from 8:00 AM to 8:00 PM.
+On Saturdays, the library is open from 9:00 AM to 1:00 PM.
+The library is closed on Sundays and public holidays.
+Students must show their college identity card to borrow books.
+Undergraduate students may borrow up to three books for fourteen days.

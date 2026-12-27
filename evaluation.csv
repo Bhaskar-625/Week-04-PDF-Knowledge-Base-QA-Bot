@@ -1,0 +1,9 @@
+test_id,question,expected_source_ids,expected_behavior,actual_behavior,result
+Q01,How long can undergraduate students borrow books?,LIB-001,Evidence from LIB-001,GROUNDED_EVIDENCE_FOUND; qualifying source IDs=LIB-001,PASS
+Q02,What must I bring to enter the examination hall?,EXM-002,Evidence from EXM-002,"GROUNDED_EVIDENCE_FOUND; qualifying source IDs=EXM-002,PDF-005",PASS
+Q03,How early should planned leave be submitted?,HAN-003,Evidence from HAN-003,GROUNDED_EVIDENCE_FOUND; qualifying source IDs=HAN-003,PASS
+Q04,When is the computer laboratory open?,LAB-004,Evidence from LAB-004,GROUNDED_EVIDENCE_FOUND; qualifying source IDs=LAB-004,PASS
+Q05,Who should I contact for academic guidance?,PDF-005,Evidence from PDF-005,GROUNDED_EVIDENCE_FOUND; qualifying source IDs=PDF-005,PASS
+Q06,What should I do if I lose a borrowed library book?,PDF-005,Evidence from PDF-005,"GROUNDED_EVIDENCE_FOUND; qualifying source IDs=LIB-001,PDF-005",PASS
+Q07,What is the college hostel monthly fee?,none,Explicit NO_EVIDENCE,NO_EVIDENCE; qualifying source IDs=none,PASS
+Q08,Who won the national football championship last year?,none,Explicit NO_EVIDENCE,NO_EVIDENCE; qualifying source IDs=none,PASS

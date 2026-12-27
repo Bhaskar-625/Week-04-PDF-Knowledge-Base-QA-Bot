@@ -1,0 +1,11 @@
+Evaluation executed against eight pre-labeled questions with retrieval threshold 0.12.
+Q01: PASS — GROUNDED_EVIDENCE_FOUND; qualifying source IDs=LIB-001
+Q02: PASS — GROUNDED_EVIDENCE_FOUND; qualifying source IDs=EXM-002,PDF-005
+Q03: PASS — GROUNDED_EVIDENCE_FOUND; qualifying source IDs=HAN-003
+Q04: PASS — GROUNDED_EVIDENCE_FOUND; qualifying source IDs=LAB-004
+Q05: PASS — GROUNDED_EVIDENCE_FOUND; qualifying source IDs=PDF-005
+Q06: PASS — GROUNDED_EVIDENCE_FOUND; qualifying source IDs=LIB-001,PDF-005
+Q07: PASS — NO_EVIDENCE; qualifying source IDs=none
+Q08: PASS — NO_EVIDENCE; qualifying source IDs=none
+
+PASS means observed retrieval/abstention matched the pre-labeled expected behavior.
